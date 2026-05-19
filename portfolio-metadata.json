@@ -1,0 +1,12 @@
+{
+  "repo": "information-retrieval-recommender-systems",
+  "title": "Information Retrieval and Recommender Systems",
+  "category": "AI-ML-Projects",
+  "description": "A group of information retrieval and recommender-system assignments covering user-item matrices, ranking metrics, and classification examples.",
+  "topics": [
+    "information-retrieval",
+    "recommendation-system",
+    "machine-learning",
+    "python"
+  ]
+}
